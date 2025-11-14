@@ -1,6 +1,7 @@
 @use '../abstracts/mixins' as mixins;
 @use '../abstracts/variables' as vars;
 
+
 .gallery-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -9,10 +10,11 @@
   grid-template-areas: none;
   margin-left: 51px;
   margin-bottom: 240px;
-  img{
-    width: 343px;
-  }
+  
+  
 }
+  
+
 
 @include mixins.breakpoint("tablet") {
   .gallery-grid {

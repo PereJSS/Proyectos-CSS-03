@@ -55,6 +55,8 @@
 @include mixins.breakpoint("desktop") {
     .home-footer {
         
+        min-width: 1440px;
+        
         display: flex;
         gap: 64px;
         .footer__logo img{
