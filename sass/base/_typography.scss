@@ -1,0 +1,87 @@
+@use "../abstracts/variables.scss" as vars;
+@use "../abstracts/mixins.scss" as mixins;
+
+body {
+  font-family: vars.$primary-font;
+  color: vars.$gray-color;
+
+}
+
+h1, h2 {
+  font-family: vars.$title-font;
+  color: vars.$black-color;
+  
+}
+   
+
+
+h1 {
+    font-size: 60px;
+    line-height: 55px;
+    text-transform: uppercase;
+    
+    
+    
+}
+h2 {
+        font-size: 50px;
+        margin-bottom: 21px;
+    }
+
+h3, h4{
+    font-family: vars.$title-font;
+    color: vars.$white-color;
+
+    
+}
+h3 {
+        font-size: 50px;
+        padding-top: 48px;
+        margin-bottom: 24px;
+
+
+    }
+p {
+    font-size: 18px;
+    line-height: 28px;
+    color: vars.$gray-color;
+    margin-bottom: 32px;
+}
+    
+.location-h1 {
+    font-size: 50px;
+    padding-top: 48px;
+    margin-bottom: 48px;
+    color:  vars.$white-color;
+}
+
+.adress {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: vars.$brown-color;
+    text-transform: uppercase;
+    font-weight:bolder;
+}
+
+@include mixins.breakpoint(tablet) {
+    h1 {
+        font-size: 70px;
+        line-height: 65px;
+        
+    }
+    .location-footer .footer__description p {
+        font-size: 16px;
+}
+}
+
+@include mixins.breakpoint("desktop") {
+     h1 {
+        font-size: 70px;
+        line-height: 65px;
+        
+    }
+    .location-footer .footer__description p {
+        font-size: 16px;
+}
+}
+    

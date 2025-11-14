@@ -1,0 +1,157 @@
+@use '../abstracts/variables' as vars;
+@use '../abstracts/mixins' as mixins;
+.location-container {
+  
+    .location-nav {
+        background-image: url(../img/location.png);
+        background-size: 375px 550px;
+        background-repeat: no-repeat;
+        height: 550px;
+
+
+        a{
+            @include mixins.secondary-btn();
+        
+            img {
+                width: 12px;
+                height: 12px;
+                margin-right: 8px;
+            }
+        }
+}
+
+
+.location-hero {
+
+    padding-bottom:56px ;
+    
+    background-color: vars.$black-color;
+
+    p:not(.adress){
+        color: vars.$white-color;
+        font-weight: 300;
+    }
+}
+
+p.adress {
+    color: vars.$brown-color;
+}
+.location-footer {
+    background-color: vars.$brown-color;
+
+    p:not(.adress){
+        color: vars.$black-color;
+        
+        margin-left: 32px;
+
+    }
+    
+    figure{
+        img{
+            width: 100px;
+            height:40px;
+            margin-top: 48px;
+            margin-left: 32px;
+            
+        }
+    }
+
+    .footer__socials {
+                padding-bottom: 48px;
+    }
+}
+}
+@include mixins.breakpoint("tablet") {
+    .location-container .location-nav a {
+        margin-left: 32px;
+    }
+    .location-container .location-nav {
+        background-size: 768px 600px;
+    }
+    .location-container .location-hero {
+        display: flex;
+        height: 433px;
+        gap: 68px;
+    }
+    .location-info {
+        margin-top: 88px;
+    }
+    .location-container .location-footer {
+        min-width: 768px;
+        max-width: 1024px;
+    }
+}
+
+    .location-container .footer__logo img {
+        width: 110px;
+        margin-top: 20px;
+    }
+    .location-container .footer__socials {
+        display: flex;
+        margin-left: 69px;
+        margin-top: 56px;
+    }
+
+    .location-h1 {
+        padding-top: 88px;
+    }
+
+    .location-footer{
+        display: flex;
+        gap: 64px;
+        height: 216px;
+    }
+
+    .footer__description {
+        margin-top: 50px;
+    }
+
+    @include mixins.breakpoint("desktop") {
+    .location-container .location-nav a {
+        margin-left: 32px;
+    }
+    .location-container .location-nav {
+     background-image: url(../img/Maps-desktop.png);   
+    background-size: 1440px 600px;
+    }
+    .location-hero {
+        display: flex;
+        height: 433px;
+        gap: 68px;
+    }
+
+   
+    
+    .location-info {
+        margin-top: 88px;
+    }
+    .location-container .location-footer {
+        min-width: 1024px;
+        max-width: 1440px;
+    }
+
+
+    .location-container .footer__logo img {
+        width: 110px;
+        margin-top: 20px;
+    }
+    .location-container .footer__socials {
+        display: flex;
+        margin-left: 69px;
+        margin-top: 56px;
+    }
+
+    .location-h1 {
+        padding-top: 88px;
+    }
+
+    .location-footer{
+        display: flex;
+        gap: 64px;
+        min-height: 285px;
+    }
+
+    .footer__description {
+        margin-top: 50px;
+    }
+}

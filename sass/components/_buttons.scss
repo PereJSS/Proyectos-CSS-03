@@ -1,0 +1,14 @@
+@use "../abstracts/mixins" as mixins;
+@use "../abstracts/variables.scss" as vars;
+
+.btn {
+    @include mixins.btn();
+}
+
+@include mixins.breakpoint("desktop") {
+  .home-hero__buttons {
+    margin-top: 414px;
+    margin-left: -75px;
+    z-index: 3;
+  }
+}

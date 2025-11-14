@@ -1,0 +1,73 @@
+@use '../abstracts/variables' as vars;
+@use '../abstracts/mixins' as mixins;
+
+ .home-footer {
+    background-color: vars.$black-color;
+    max-width: 375px;
+
+    p{
+        color: vars.$white-color;
+        padding-top: 38px;
+        padding-bottom: 47px;
+        margin-left: 32px;
+
+    }
+    
+    figure{
+        img{
+            width: 100px;
+            height:40px;
+            margin-top: 48px;
+            margin-left: 32px;
+        }
+    }
+
+    .footer__socials {
+        padding-bottom: 48px;
+        padding-left: 32px;
+
+        img {
+            width: 20px;
+            height: 20px;
+        }
+    }
+    }
+@include mixins.breakpoint("tablet") {
+    .home-footer {
+        max-width: 768px;
+        display: flex;
+        gap: 64px;
+        .footer__logo img{
+            width: 110px;
+            margin-top: 20px;
+        }
+        .footer__socials {
+            display: flex;
+            margin-left: 69px;
+            margin-top: 56px;
+        }
+        .footer__description {
+            margin-top: 20px;
+        }
+    }
+}
+
+@include mixins.breakpoint("desktop") {
+    .home-footer {
+        
+        display: flex;
+        gap: 64px;
+        .footer__logo img{
+            width: 110px;
+            margin-top: 60px;
+        }
+        .footer__socials {
+            display: flex;
+            margin-left: 69px;
+            margin-top: 56px;
+        }
+        .footer__description {
+            margin-top: 20px;
+        }
+    }
+}

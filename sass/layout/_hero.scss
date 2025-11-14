@@ -1,0 +1,150 @@
+@use "../abstracts/mixins" as mixins;
+@use "../abstracts/variables.scss" as vars;
+
+
+
+
+
+
+.home-hero {
+    margin-bottom: 120px;
+    height: 700px;
+  
+    &__content {
+        display: flex;
+        flex-direction: column;
+        
+        figure{
+            margin-bottom: 32px;
+            img{
+                width: 375px;
+                height: 240px;
+            }
+        }
+        .hero__text {
+            display: flex;
+            flex-direction: column;
+            .home-hero__title {
+                color: vars.$black-color;
+                margin-bottom: 32px;
+            }
+            .home-hero__description {
+                margin-bottom: 32px;
+            }
+        }
+    }
+}
+
+
+@include mixins.breakpoint("tablet") {
+    .home-hero {
+        margin-bottom: 0;
+        &__content {
+            position: relative;
+            flex-direction: row;
+            align-items: flex-start;
+            figure {
+                position: relative;
+                z-index: 1;
+                img {
+                    width: 437px;
+                    height: 700px;
+                    position: relative;
+                    z-index: 1;
+                }
+            }
+            .hero__text {
+                position: absolute;
+                top: 160px; 
+                left: auto;
+                right: -85px;
+                z-index: 2;
+                width: 60%; 
+                .home-hero__title,
+                .home-hero__description {
+                    margin-left: 0;
+                    position: relative;
+                    z-index: 2;
+                    width: 339px;
+                    height: 112px;
+                }
+            }
+            .home-hero__buttons {
+               margin-top:483px ;
+                margin-left: -60px; 
+                position: relative;
+                z-index: 3;
+            }
+        }
+    }
+}
+
+@include mixins.breakpoint("desktop") {
+    .home-hero {
+        margin-bottom: 0;
+        &__content {
+            position: relative;
+            flex-direction: row;
+            align-items: flex-start;
+            figure {
+                position: relative;
+                z-index: 1;
+                padding-left: 400px;
+                img {
+                    width: 540px;
+                    height: 800px;
+                    position: relative;
+                    z-index: 1;
+                }
+            }
+            .hero__text {
+                position: absolute;
+                top: 160px; 
+                left: auto;
+                right: -85px;
+                z-index: 2;
+                width: 60%; 
+                .home-hero__title,
+                .home-hero__description {
+                    margin-left: 0;
+                    position: relative;
+                    z-index: 2;
+                    width: 339px;
+                    height: 112px;
+                }
+                .home-hero__title{
+                    color: vars.$white-color;
+                    margin-left:-380px;
+                }
+
+                .home-hero__description{
+                    margin-left: 280px;
+                    width: 350px;
+                    height: 160px;
+                    font-size: 22px;
+                    margin-top: -140px;
+            }
+
+            .home-hero__buttons {
+                position: relative;
+                margin-top: 400px;
+                margin-left: -60px;
+               
+            }
+        }
+    }
+
+    .home-hero__content figure::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        background-color: vars.$black-color;
+       width: 400px;
+       height: 800px;
+       
+
+}
+}
+
+}
