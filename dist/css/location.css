@@ -1,0 +1,191 @@
+.location-container .location-nav {
+  background-image: url(../img/location.png);
+  background-size: 375px 620px;
+  background-repeat: no-repeat;
+  height: 620px;
+}
+.location-container .location-nav a {
+  display: flex;
+  align-items: center;
+  font-family: "Big Shoulders", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  overflow: hidden;
+  margin-left: 0px;
+}
+.location-container .location-nav a .btn__icon {
+  background: #D5966C;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  order: -1;
+  padding: 16px 24px 16px 24px;
+}
+.location-container .location-nav a .btn__icon img {
+  width: 24px;
+  height: 24px;
+  transform: rotate(180deg);
+}
+.location-container .location-nav a .btn__text {
+  background: #151515;
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 16px 24px 16px 24px;
+}
+.location-container .location-nav a:hover .btn__text, .location-container .location-nav a:active .btn__text {
+  background: #D5966C;
+  color: #FFFFFF;
+}
+.location-container .location-nav a:hover .btn__icon, .location-container .location-nav a:active .btn__icon {
+  background: #151515;
+}
+.location-container .location-nav a img {
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+}
+.location-container .location-hero {
+  padding-bottom: 56px;
+  background-color: #151515;
+}
+.location-container .location-hero p:not(.adress) {
+  color: #FFFFFF;
+  font-weight: 300;
+}
+.location-container p.adress {
+  color: #D5966C;
+}
+.location-container .location-footer {
+  background-color: #D5966C;
+  max-width: 375px;
+  height: 336px;
+}
+.location-container .location-footer p {
+  color: #151515;
+  margin-left: 32px;
+}
+@media (max-width: 767px) {
+  .location-container .location-footer figure img {
+    width: 100px;
+    height: 40px;
+    margin-top: 48px;
+    margin-left: 32px;
+  }
+}
+.location-container .location-footer .footer__socials {
+  padding-bottom: 48px;
+  padding-left: 32px;
+}
+.location-container .location-footer .footer__socials img {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 1024px) and (min-width: 768px) {
+  .location-container .location-nav a {
+    margin-left: 32px;
+  }
+  .location-container .location-nav {
+    background-size: 768px 600px;
+  }
+  .location-hero {
+    display: flex;
+    height: 433px;
+    gap: 68px;
+  }
+  .location-info {
+    margin-top: 88px;
+  }
+  .location-container .location-footer {
+    min-width: 768px;
+    max-width: 1024px;
+  }
+  .location-footer {
+    display: flex;
+    gap: 64px;
+  }
+}
+.location-container .footer__logo img {
+  width: 110px;
+  margin-top: 20px;
+}
+
+.location-container .footer__socials {
+  display: flex;
+  margin-top: 18px;
+}
+
+.location-h1 {
+  padding-top: 88px;
+}
+
+.location-footer {
+  gap: 64px;
+  height: 216px;
+}
+
+.footer__description {
+  margin-top: 30px;
+}
+
+@media (max-width: 1920px) and (min-width: 1025px) {
+  .location-container .location-nav a {
+    margin-left: 150px;
+  }
+  .location-container .location-nav {
+    background-image: url(../img/Maps-desktop.png);
+    background-size: 1440px 620px;
+  }
+  .location-hero {
+    display: flex;
+    height: 570px;
+    gap: 220px;
+  }
+  .location-h1 {
+    max-width: 240px;
+    margin-left: 140px;
+  }
+  .location-info {
+    margin-top: 88px;
+    max-width: 455px;
+  }
+  .location-container .location-footer {
+    min-width: 1024px;
+    max-width: 1920px;
+  }
+  .location-container .location-footer .footer__logo img {
+    width: 159px;
+    height: 58px;
+    margin-top: 50%;
+  }
+  .location-container .location-footer .footer__socials {
+    display: flex;
+    margin-left: 69px;
+    margin-top: 56px;
+  }
+  .location-h1 {
+    padding-top: 88px;
+  }
+  .location-footer {
+    display: flex;
+    gap: 64px;
+    min-height: 285px;
+  }
+  p.footer__description {
+    margin-top: 50px;
+    max-width: 430px;
+    margin-left: 140px;
+  }
+}
+.location-footer .footer__description {
+  display: block;
+  white-space: normal;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}/*# sourceMappingURL=location.css.map */

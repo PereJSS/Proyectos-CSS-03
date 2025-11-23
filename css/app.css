@@ -19,8 +19,13 @@
   grid-template-rows: auto;
   gap: 20px;
   grid-template-areas: none;
-  margin-left: 51px;
   margin-bottom: 240px;
+}
+@media (max-width: 767px) {
+  .gallery-grid .gallery-1, .gallery-grid .gallery-2, .gallery-grid .gallery-bank, .gallery-grid .come {
+    width: 343px;
+    margin-left: 0;
+  }
 }
 
 @media (max-width: 1024px) and (min-width: 768px) {
@@ -50,10 +55,8 @@
        object-fit: cover;
   }
   .gallery-grid .come {
-    padding: 32px 24px;
+    padding: 10px;
     box-sizing: border-box;
-    width: auto;
-    height: auto;
     grid-area: come;
     display: flex;
     flex-direction: column;
@@ -97,16 +100,33 @@
   .gallery-bank,
   .gallery-1,
   .gallery-2 {
-    width: 100%;
-    height: 100%;
     -o-object-fit: cover;
        object-fit: cover;
+  }
+  .gallery-bank, .gallery-1 {
+    width: 398px;
+  }
+  .gallery-bank {
+    height: 720px;
+  }
+  .gallery-2, .come {
+    width: 280px;
+    margin-left: 120px;
+  }
+  .gallery-1 {
+    height: 400px;
+  }
+  .gallery-2 {
+    height: 313px;
+  }
+  .come {
+    height: 396px;
   }
   .gallery-text.dark.come-mobile {
     display: none;
   }
 }
-@media (max-width: 1024px) and (min-width: 768px) and (max-width: 767px) {
+@media (max-width: 767px) {
   .gallery-grid {
     grid-template-columns: 1fr;
     grid-template-rows: auto;
@@ -158,7 +178,7 @@
     padding: 32px 24px;
     box-sizing: border-box;
     width: 445px;
-    height: auto;
+    height: 392px;
     grid-area: come;
     display: flex;
     flex-direction: column;
@@ -169,8 +189,6 @@
   }
   .gallery-grid .come__title,
   .gallery-grid .come__description {
-    width: auto;
-    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -179,7 +197,7 @@
   }
   .gallery-grid .gallery-text {
     background: #fff;
-    padding: 32px 28px 32px 0;
+    padding: 120px 125px 60px 0;
     align-self: start;
     box-sizing: border-box;
     display: flex;
@@ -187,7 +205,8 @@
     justify-content: center;
     align-items: flex-start;
     text-align: left;
-    height: 100%;
+    width: 380px;
+    height: 280px;
   }
   .gallery-grid .gallery-text h2 {
     font-size: 2.2rem;
@@ -199,40 +218,24 @@
     line-height: 1.5;
     margin-bottom: 0;
   }
-  .gallery-bank,
-  .gallery-1,
-  .gallery-2 {
-    width: 100%;
-    height: 100%;
-    -o-object-fit: cover;
-       object-fit: cover;
-  }
   .gallery-2, .come {
     width: 445px;
-    margin-left: 200px;
+    margin-left: 348px;
   }
   .gallery-bank {
-    width: 490px;
+    width: 635px;
+    height: 720px;
   }
   .gallery-text.dark.come-mobile {
     display: none;
   }
-}
-@media (max-width: 1920px) and (min-width: 1025px) and (max-width: 767px) {
-  .gallery-grid {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    grid-template-areas: none;
-    gap: 20px;
+  .gallery-2 {
+    height: 313px;
   }
-  .gallery-text, .gallery-text.dark {
-    padding: 20px 12px;
-  }
-  .gallery-text.dark.come-mobile {
-    display: block;
-    margin-top: 20px;
-    grid-column: 1/span 1;
-    grid-row: auto;
+  .gallery-1 {
+    width: 635px;
+    height: 400px;
+    margin-left: 155px;
   }
 }
 * {
@@ -391,39 +394,43 @@ p {
 @media (max-width: 1024px) and (min-width: 768px) {
   .home-footer {
     max-width: 768px;
+    height: 216px;
     display: flex;
     gap: 64px;
   }
   .home-footer .footer__logo img {
     width: 110px;
-    margin-top: 20px;
+    margin-top: 56px;
   }
   .home-footer .footer__socials {
     display: flex;
-    margin-left: 69px;
+    padding: 0;
     margin-top: 56px;
   }
   .home-footer .footer__description {
     margin-top: 20px;
+    font-size: 16px;
+    width: 281px;
+    height: 104px;
+    flex-shrink: 0;
   }
 }
 @media (max-width: 1920px) and (min-width: 1025px) {
   .home-footer {
     min-width: 1440px;
+    max-width: 100%;
     display: flex;
     gap: 64px;
+    align-items: center;
+    justify-content: center;
   }
   .home-footer .footer__logo img {
     width: 110px;
-    margin-top: 60px;
+    margin-top: 0px;
   }
   .home-footer .footer__socials {
     display: flex;
     margin-left: 69px;
-    margin-top: 56px;
-  }
-  .home-footer .footer__description {
-    margin-top: 20px;
   }
 }
 .home-hero {
@@ -434,10 +441,10 @@ p {
   display: flex;
   flex-direction: column;
 }
-.home-hero__content figure {
+.home-hero__content .hero__picture {
   margin-bottom: 32px;
 }
-.home-hero__content figure img {
+.home-hero__content .hero__picture img {
   width: 375px;
   height: 240px;
 }
@@ -559,9 +566,9 @@ p {
 }
 .location-container .location-nav {
   background-image: url(../img/location.png);
-  background-size: 375px 550px;
+  background-size: 375px 620px;
   background-repeat: no-repeat;
-  height: 550px;
+  height: 600px;
 }
 .location-container .location-nav a {
   display: flex;
@@ -622,19 +629,28 @@ p {
 }
 .location-container .location-footer {
   background-color: #D5966C;
+  max-width: 375px;
+  height: 336px;
 }
-.location-container .location-footer p:not(.adress) {
+.location-container .location-footer p {
   color: #151515;
   margin-left: 32px;
 }
-.location-container .location-footer figure img {
-  width: 100px;
-  height: 40px;
-  margin-top: 48px;
-  margin-left: 32px;
+@media (max-width: 767px) {
+  .location-container .location-footer figure img {
+    width: 100px;
+    height: 40px;
+    margin-top: 48px;
+    margin-left: 32px;
+  }
 }
 .location-container .location-footer .footer__socials {
-  padding-bottom: 48px;
+  margin-top: -10px;
+  padding-left: 32px;
+}
+.location-container .location-footer .footer__socials img {
+  width: 20px;
+  height: 20px;
 }
 
 @media (max-width: 1024px) and (min-width: 768px) {
@@ -644,7 +660,7 @@ p {
   .location-container .location-nav {
     background-size: 768px 600px;
   }
-  .location-container .location-hero {
+  .location-hero {
     display: flex;
     height: 433px;
     gap: 68px;
@@ -656,60 +672,68 @@ p {
     min-width: 768px;
     max-width: 1024px;
   }
-}
-.location-container .footer__logo img {
-  width: 110px;
-  margin-top: 20px;
-}
-
-.location-container .footer__socials {
-  display: flex;
-  margin-left: 69px;
-  margin-top: 56px;
-}
-
-.location-h1 {
-  padding-top: 88px;
-}
-
-.location-footer {
-  display: flex;
-  gap: 64px;
-  height: 216px;
-}
-
-.footer__description {
-  margin-top: 50px;
-}
-
-@media (max-width: 1920px) and (min-width: 1025px) {
-  .location-container .location-nav a {
-    margin-left: 32px;
-  }
-  .location-container .location-nav {
-    background-image: url(../img/Maps-desktop.png);
-    background-size: 1440px 600px;
-  }
-  .location-hero {
+  .location-footer {
     display: flex;
-    height: 433px;
-    gap: 68px;
-  }
-  .location-info {
-    margin-top: 88px;
-  }
-  .location-container .location-footer {
-    min-width: 1024px;
-    max-width: 1440px;
+    gap: 64px;
   }
   .location-container .footer__logo img {
     width: 110px;
-    margin-top: 20px;
+    height: 40px;
+    margin-top: 56px;
+    margin-left: 40px;
   }
   .location-container .footer__socials {
     display: flex;
-    margin-left: 69px;
+  }
+  .location-container .footer__socials img {
     margin-top: 56px;
+  }
+  .location-h1 {
+    padding-top: 88px;
+  }
+  .location-footer {
+    gap: 64px;
+    height: 216px;
+  }
+  .footer__description {
+    margin-top: 56px;
+  }
+}
+@media (max-width: 1920px) and (min-width: 1025px) {
+  .location-container .location-nav a {
+    margin-left: 150px;
+  }
+  .location-container .location-nav {
+    background-image: url(../img/Maps-desktop.png);
+    background-size: 1440px 620px;
+  }
+  .location-hero {
+    display: flex;
+    height: 570px;
+    gap: 220px;
+  }
+  .location-h1 {
+    max-width: 240px;
+    margin-left: 140px;
+  }
+  .location-info {
+    margin-top: 88px;
+    max-width: 455px;
+  }
+  .location-container .location-footer {
+    min-width: 1024px;
+    max-width: 1920px;
+  }
+  .location-container .location-footer .footer__logo img {
+    width: 159px;
+    height: 58px;
+    margin-top: 45%;
+    margin-left: 120px;
+  }
+  .location-container .location-footer .footer__socials {
+    display: flex;
+    margin-left: 75px;
+    margin-top: 8%;
   }
   .location-h1 {
     padding-top: 88px;
@@ -719,10 +743,22 @@ p {
     gap: 64px;
     min-height: 285px;
   }
-  .footer__description {
-    margin-top: 50px;
+  p.footer__description {
+    margin-top: 100px;
+    max-width: 430px;
+    margin-left: 140px;
   }
 }
+.location-footer .footer__description {
+  display: block;
+  white-space: normal;
+  padding-bottom: 20px;
+}
+
+.container {
+  max-width: 375px;
+}
+
 body {
   overflow-x: hidden;
   font-family: "Outfit", sans-serif;

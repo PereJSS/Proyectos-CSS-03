@@ -35,20 +35,26 @@
 @include mixins.breakpoint("tablet") {
     .home-footer {
         max-width: 768px;
+        height: 216px;
         display: flex;
         gap: 64px;
         .footer__logo img{
             width: 110px;
-            margin-top: 20px;
+            margin-top: 56px;
         }
         .footer__socials {
             display: flex;
-            margin-left: 69px;
+            padding: 0;
             margin-top: 56px;
         }
         .footer__description {
             margin-top: 20px;
+            font-size: 16px;
+            width: 281px;
+            height: 104px;
+            flex-shrink: 0;
         }
+
     }
 }
 
@@ -56,20 +62,24 @@
     .home-footer {
         
         min-width: 1440px;
+        max-width: 100%;
         
         display: flex;
         gap: 64px;
+        align-items: center;
+        justify-content: center;
         .footer__logo img{
             width: 110px;
-            margin-top: 60px;
+            margin-top: 0px;
+            
         }
         .footer__socials {
             display: flex;
             margin-left: 69px;
-            margin-top: 56px;
+            
         }
         .footer__description {
-            margin-top: 20px;
+            
         }
     }
 }

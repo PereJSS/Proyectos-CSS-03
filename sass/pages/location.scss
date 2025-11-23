@@ -4,9 +4,9 @@
   
     .location-nav {
         background-image: url(../img/location.png);
-        background-size: 375px 550px;
+        background-size: 375px 620px;
         background-repeat: no-repeat;
-        height: 550px;
+        height: 600px;
 
 
         a{
@@ -38,28 +38,37 @@ p.adress {
 }
 .location-footer {
     background-color: vars.$brown-color;
+    max-width: 375px;
+    height: 336px;
 
-    p:not(.adress){
+    p{
         color: vars.$black-color;
+        
         
         margin-left: 32px;
 
+
     }
     
-    figure{
-        img{
+    figure img{
+        @media(max-width: 767px) {
             width: 100px;
             height:40px;
             margin-top: 48px;
             margin-left: 32px;
-            
         }
     }
 
     .footer__socials {
-                padding-bottom: 48px;
+        margin-top: -10px;
+        padding-left: 32px;
+
+        img {
+            width: 20px;
+            height: 20px;
+        }
     }
-}
+    }
 }
 @include mixins.breakpoint("tablet") {
     .location-container .location-nav a {
@@ -68,7 +77,7 @@ p.adress {
     .location-container .location-nav {
         background-size: 768px 600px;
     }
-    .location-container .location-hero {
+    .location-hero {
         display: flex;
         height: 433px;
         gap: 68px;
@@ -80,16 +89,24 @@ p.adress {
         min-width: 768px;
         max-width: 1024px;
     }
-}
+    .location-footer{
+        
+        display: flex;
+        gap: 64px;
+    }
+
 
     .location-container .footer__logo img {
         width: 110px;
-        margin-top: 20px;
+        height: 40px;
+        margin-top: 56px;
+        margin-left: 40px;
     }
     .location-container .footer__socials {
         display: flex;
-        margin-left: 69px;
+       img{
         margin-top: 56px;
+       }
     }
 
     .location-h1 {
@@ -97,48 +114,57 @@ p.adress {
     }
 
     .location-footer{
-        display: flex;
+        
         gap: 64px;
         height: 216px;
     }
 
     .footer__description {
-        margin-top: 50px;
+        margin-top: 56px;
     }
-
+}
     @include mixins.breakpoint("desktop") {
     .location-container .location-nav a {
-        margin-left: 32px;
+        margin-left: 150px;
     }
     .location-container .location-nav {
      background-image: url(../img/Maps-desktop.png);   
-    background-size: 1440px 600px;
+    background-size: 1440px 620px;
     }
     .location-hero {
         display: flex;
-        height: 433px;
-        gap: 68px;
+        height: 570px;
+        gap: 220px;
+    }
+
+    .location-h1{
+        max-width: 240px;
+        margin-left: 140px;
     }
 
    
     
     .location-info {
         margin-top: 88px;
+        max-width: 455px;
     }
     .location-container .location-footer {
         min-width: 1024px;
-        max-width: 1440px;
+        max-width: 1920px;
+        
     }
 
 
-    .location-container .footer__logo img {
-        width: 110px;
-        margin-top: 20px;
+    .location-container .location-footer .footer__logo img {
+        width: 159px;
+        height: 58px;
+        margin-top: 45%;
+        margin-left: 120px;
     }
-    .location-container .footer__socials {
+    .location-container .location-footer .footer__socials {
         display: flex;
-        margin-left: 69px;
-        margin-top: 56px;
+        margin-left: 75px;
+        margin-top: 8%;
     }
 
     .location-h1 {
@@ -151,7 +177,17 @@ p.adress {
         min-height: 285px;
     }
 
-    .footer__description {
-        margin-top: 50px;
+    p.footer__description {
+        margin-top: 100px;
+        max-width: 430px;
+        margin-left: 140px;
     }
 }
+
+.location-footer .footer__description {
+  display: block;
+  white-space: normal;
+    
+  padding-bottom: 20px;
+}
+
